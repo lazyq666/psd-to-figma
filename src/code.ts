@@ -10,7 +10,7 @@ let currentLocale: Locale = 'zh';
 figma.showUI(__html__, {
   width: 340,
   height: 410,
-  title: 'PSD Import & Export',
+  title: 'Layers to PSD',
   themeColors: true,
 });
 

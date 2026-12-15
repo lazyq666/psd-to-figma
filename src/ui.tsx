@@ -26,7 +26,7 @@ import './ui.css';
 
 declare const __VERSION__: string;
 
-const REPO_OWNER = '4NaNBo1';
+const REPO_OWNER = 'lazyq666';
 const REPO_NAME = 'psd-to-figma';
 const CURRENT_VERSION = __VERSION__;
 

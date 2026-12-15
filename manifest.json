@@ -1,10 +1,11 @@
 {
-  "name": "PSD Import & Export",
-  "id": "psd-to-figma-importer",
+  "name": "Layers to PSD",
+  "id": "1712387279456069385",
   "api": "1.0.0",
   "main": "dist/code.js",
   "ui": "dist/ui.html",
   "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
   "networkAccess": {
     "allowedDomains": ["https://api.github.com"]
   }
